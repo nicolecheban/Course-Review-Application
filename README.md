@@ -1,37 +1,39 @@
-# Course-Review-Application
+# Course Review Application
 
-## Authors
-1) Nicole Cheban, cmg4nk, nicolecheban
-2) Katherine Capone, sqr8gg, Katie-Capone
-3) Ibaad Hassan, zxr2ex, Ibaad0818
+## Project Overview
+The Course Review Application is a JavaFX-based desktop application designed to help students share and discover course experiences. It allows users to:
+*   **Create Accounts & Log In**: Secure user authentication with username and password.
+*   **Search Courses**: Find courses by subject mnemonic, number, or title.
+*   **Add Courses**: Contribute to the database by adding new courses.
+*   **Write & Edit Reviews**: Rate courses (1-5 stars) and write detailed comments.
+*   **Manage Reviews**: View and delete your own past reviews.
 
-## To Run
+The application uses a SQLite database (`users.db`) to store all data persistently.
 
-Navigate to the project directory and run the following commands in a command line shell:
-* ./gradlew build
-* ./gradlew run
+## How to Run
 
-## Contributions
+**Prerequisites**:
+*   Java JDK 17 or higher (Project uses Java 21 features)
+*   Gradle (Wrapper included)
 
-List the primary contributions of each author. It is recommended to update this with your contributions after each coding session.:
+**Steps**:
+1.  Open a terminal or command prompt.
+2.  Navigate to the project root directory.
+3.  Build the project:
+    ```bash
+    ./gradlew build
+    ```
+    *(On Windows, use `gradlew build`)*
+4.  Run the application:
+    ```bash
+    ./gradlew run
+    ```
+    *(On Windows, use `gradlew run`)*
 
-### Nicole
+## Specific Contributions
 
-* All functionality and graphics for Login scene
-* All functionality and graphics for Sign Up scene
-* All functionality and graphics for My Reviews scene
+*   **Login Scene**: Implemented the complete UI and functionality for user authentication (`log-in.fxml`, `CourseReviewsController`).
+*   **Sign Up Scene**: Implemented the complete UI and functionality for new user registration (`sign-up.fxml`, `CourseReviewsController`).
+*   **My Reviews Scene**: Implemented the UI and functionality for users to view their submission history (`my-reviews.fxml`, `MyReviewsController`).
 
-### Katherine Capone
 
-* Functionality and graphics for Course Reviews scene
-* Functionality and graphics for Add/Edit Review scene
-* Integration of Scenes (with UserSession) and display aesthetics
-
-### Ibaad Hassan
-
-* Functionality and graphics for Course Search scene
-* Functionality and graphics for Add Course scene
-
-## Issues
-
-List any known issues (bugs, incorrect behavior, etc.) at the time of submission.
